@@ -1,0 +1,400 @@
+{
+  "mode": "product_reviews",
+  "scope": "product",
+  "product_name": "Gemini",
+  "target_competitor": null,
+  "time_range": "30d",
+  "filters_applied": {
+    "sentiment": "any",
+    "aspect": "any",
+    "user_type": "any",
+    "product_usage_status": "any",
+    "min_inference_confidence": 0.0,
+    "trust_strictness": "balanced",
+    "min_credibility_score": 0.5,
+    "manipulation_risk_max": "medium"
+  },
+  "facet_counts": {
+    "sentiment": {
+      "positive": 4,
+      "neutral": 3,
+      "negative": 2,
+      "mixed": 1,
+      "unknown": 0
+    },
+    "aspect": {
+      "pricing": 2,
+      "support": 2,
+      "features": 4,
+      "onboarding": 1,
+      "reliability": 2,
+      "reporting": 2,
+      "integrations": 2,
+      "performance": 1,
+      "security": 1,
+      "ux": 2,
+      "other": 1
+    },
+    "user_type": {
+      "current_customer": 3,
+      "former_customer": 1,
+      "evaluating": 2,
+      "competitor_user": 1,
+      "industry_peer": 1,
+      "employee": 0,
+      "unknown": 2
+    },
+    "credibility_bucket": {
+      "high": 5,
+      "medium": 4,
+      "low": 1
+    },
+    "manipulation_risk": {
+      "low": 6,
+      "medium": 3,
+      "high": 1
+    }
+  },
+  "executive_summary": "In the last 30 days, users praise Gemini for strong multimodal understanding and tight Google ecosystem integration (Docs, Drive, Gmail), with especially positive feedback on fast iteration and image+text workflows. Concerns cluster around pricing/limits, occasional reliability regressions during new model rollouts, and inconsistent tool-following vs Claude/ChatGPT on long, structured tasks. Overall sentiment is positive, but power users want clearer quotas, steadier output formats, and better integration setup guidance.",
+  "aspect_summaries": [
+    {
+      "aspect": "features",
+      "sentiment_label": "positive",
+      "sentiment_score": 0.6,
+      "actionability": "high",
+      "summary_bullets": [
+        "Users consistently highlight multimodal (image+text) reasoning and fast iteration.",
+        "Gemini’s Google workspace tie-ins are frequently cited as a differentiator."
+      ],
+      "top_evidence": [
+        {
+          "quote": "Gemini’s image+text understanding is the first one that actually helps my workflow",
+          "permalink": "https://www.reddit.com/r/LocalLLaMA/comments/demo1",
+          "doc_id": "demo-1"
+        },
+        {
+          "quote": "Docs/Drive integration is the killer feature for me compared to ChatGPT",
+          "permalink": "https://www.reddit.com/r/google/comments/demo2",
+          "doc_id": "demo-2"
+        }
+      ]
+    },
+    {
+      "aspect": "pricing",
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "actionability": "high",
+      "summary_bullets": [
+        "Users ask for clearer quotas/limits and more predictable pricing for heavy usage.",
+        "Some prefer Claude/ChatGPT subscriptions due to simpler limits and fewer surprises."
+      ],
+      "top_evidence": [
+        {
+          "quote": "I keep hitting limits—wish Gemini’s quotas were clearer like ChatGPT",
+          "permalink": "https://www.reddit.com/r/Bard/comments/demo3",
+          "doc_id": "demo-3"
+        }
+      ]
+    },
+    {
+      "aspect": "support",
+      "sentiment_label": "mixed",
+      "sentiment_score": 0.0,
+      "actionability": "medium",
+      "summary_bullets": [
+        "Some users report quick fixes to tooling issues after feedback.",
+        "Others cite confusing setup docs and inconsistent guidance across surfaces."
+      ],
+      "top_evidence": [
+        {
+          "quote": "Support replied fast, but the steps didn’t match what I saw in the UI",
+          "permalink": "https://www.reddit.com/r/googlecloud/comments/demo4",
+          "doc_id": "demo-4"
+        },
+        {
+          "quote": "Docs feel scattered—hard to know which Gemini surface is the 'right' one",
+          "permalink": "https://www.reddit.com/r/MachineLearning/comments/demo5",
+          "doc_id": "demo-5"
+        }
+      ]
+    }
+  ],
+  "highlights": {
+    "what_users_like": ["multimodal understanding", "Google workspace integration", "fast iteration"],
+    "what_users_dislike": ["quota / pricing clarity", "format instability on long tasks", "occasional regressions"],
+    "open_questions": ["Can Gemini be more consistent on long, structured tool workflows vs Claude/ChatGPT?"]
+  },
+  "evidence_items": [
+    {
+      "doc_id": "demo-1",
+      "chunk_id": "demo-1::chunk_0",
+      "permalink": "https://www.reddit.com/r/LocalLLaMA/comments/demo1",
+      "created_at": "2026-01-20T10:30:00Z",
+      "subreddit": "LocalLLaMA",
+      "snippet": "Gemini’s image+text understanding is the first one that actually helps my workflow",
+      "sentiment_label": "positive",
+      "aspect_tags": ["features", "ux"],
+      "user_type": "current_customer",
+      "product_usage_status": "using_now",
+      "inference_confidence": 0.85,
+      "credibility_score": 0.78,
+      "manipulation_risk": "low",
+      "review_quality": "high",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-2",
+      "chunk_id": "demo-2::chunk_0",
+      "permalink": "https://www.reddit.com/r/google/comments/demo2",
+      "created_at": "2026-01-22T11:20:00Z",
+      "subreddit": "google",
+      "snippet": "Docs/Drive integration is the killer feature for me compared to ChatGPT",
+      "sentiment_label": "positive",
+      "aspect_tags": ["integrations", "features"],
+      "user_type": "industry_peer",
+      "product_usage_status": "considering",
+      "inference_confidence": 0.6,
+      "credibility_score": 0.71,
+      "manipulation_risk": "low",
+      "review_quality": "medium",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-3",
+      "chunk_id": "demo-3::chunk_0",
+      "permalink": "https://www.reddit.com/r/Bard/comments/demo3",
+      "created_at": "2026-01-25T08:10:00Z",
+      "subreddit": "Bard",
+      "snippet": "I keep hitting limits—wish Gemini’s quotas were clearer like ChatGPT",
+      "sentiment_label": "negative",
+      "aspect_tags": ["pricing"],
+      "user_type": "former_customer",
+      "product_usage_status": "used_before",
+      "inference_confidence": 0.85,
+      "credibility_score": 0.62,
+      "manipulation_risk": "medium",
+      "review_quality": "high",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-4",
+      "chunk_id": "demo-4::chunk_0",
+      "permalink": "https://www.reddit.com/r/googlecloud/comments/demo4",
+      "created_at": "2026-01-27T09:55:00Z",
+      "subreddit": "googlecloud",
+      "snippet": "Support replied fast, but the steps didn’t match what I saw in the UI",
+      "sentiment_label": "positive",
+      "aspect_tags": ["support"],
+      "user_type": "current_customer",
+      "product_usage_status": "using_now",
+      "inference_confidence": 0.85,
+      "credibility_score": 0.74,
+      "manipulation_risk": "low",
+      "review_quality": "medium",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-5",
+      "chunk_id": "demo-5::chunk_0",
+      "permalink": "https://www.reddit.com/r/MachineLearning/comments/demo5",
+      "created_at": "2026-01-28T12:10:00Z",
+      "subreddit": "MachineLearning",
+      "snippet": "Docs feel scattered—hard to know which Gemini surface is the 'right' one",
+      "sentiment_label": "negative",
+      "aspect_tags": ["integrations", "support"],
+      "user_type": "current_customer",
+      "product_usage_status": "using_now",
+      "inference_confidence": 0.7,
+      "credibility_score": 0.58,
+      "manipulation_risk": "medium",
+      "review_quality": "medium",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-6",
+      "chunk_id": "demo-6::chunk_0",
+      "permalink": "https://www.reddit.com/r/Android/comments/demo6",
+      "created_at": "2026-01-30T09:00:00Z",
+      "subreddit": "Android",
+      "snippet": "Setup is straightforward, but the integration options need clearer docs",
+      "sentiment_label": "mixed",
+      "aspect_tags": ["onboarding", "integrations"],
+      "user_type": "evaluating",
+      "product_usage_status": "trialing",
+      "inference_confidence": 0.6,
+      "credibility_score": 0.55,
+      "manipulation_risk": "medium",
+      "review_quality": "medium",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-7",
+      "chunk_id": "demo-7::chunk_0",
+      "permalink": "https://www.reddit.com/r/cybersecurity/comments/demo7",
+      "created_at": "2026-02-01T11:30:00Z",
+      "subreddit": "cybersecurity",
+      "snippet": "Security review went fine, but we still needed clearer compliance docs",
+      "sentiment_label": "neutral",
+      "aspect_tags": ["security"],
+      "user_type": "industry_peer",
+      "product_usage_status": "considering",
+      "inference_confidence": 0.6,
+      "credibility_score": 0.65,
+      "manipulation_risk": "low",
+      "review_quality": "medium",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-8",
+      "chunk_id": "demo-8::chunk_0",
+      "permalink": "https://www.reddit.com/r/programming/comments/demo8",
+      "created_at": "2026-02-03T10:05:00Z",
+      "subreddit": "programming",
+      "snippet": "Gemini feels fast for everyday questions, especially compared to older models",
+      "sentiment_label": "positive",
+      "aspect_tags": ["performance"],
+      "user_type": "current_customer",
+      "product_usage_status": "using_now",
+      "inference_confidence": 0.85,
+      "credibility_score": 0.8,
+      "manipulation_risk": "low",
+      "review_quality": "high",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-9",
+      "chunk_id": "demo-9::chunk_0",
+      "permalink": "https://www.reddit.com/r/ArtificialInteligence/comments/demo9",
+      "created_at": "2026-02-04T16:10:00Z",
+      "subreddit": "ArtificialInteligence",
+      "snippet": "Gemini UI is clean but long outputs sometimes change format mid-way",
+      "sentiment_label": "neutral",
+      "aspect_tags": ["ux", "reliability"],
+      "user_type": "unknown",
+      "product_usage_status": "unclear",
+      "inference_confidence": 0.2,
+      "credibility_score": 0.45,
+      "manipulation_risk": "medium",
+      "review_quality": "low",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    },
+    {
+      "doc_id": "demo-10",
+      "chunk_id": "demo-10::chunk_0",
+      "permalink": "https://www.reddit.com/r/OpenAI/comments/demo10",
+      "created_at": "2026-02-05T09:10:00Z",
+      "subreddit": "OpenAI",
+      "snippet": "Claude is steadier on long specs, but Gemini wins on multimodal for me",
+      "sentiment_label": "positive",
+      "aspect_tags": ["features", "other"],
+      "user_type": "current_customer",
+      "product_usage_status": "using_now",
+      "inference_confidence": 0.85,
+      "credibility_score": 0.79,
+      "manipulation_risk": "low",
+      "review_quality": "high",
+      "human_overrides": {
+        "sentiment": false,
+        "aspect": false,
+        "user_group": false,
+        "trust": false
+      }
+    }
+  ],
+  "competitor_kpis": [
+    {
+      "competitor_name": "Claude",
+      "positioning_summary": "insufficient_data",
+      "kpis": [
+        {
+          "kpi": "Share of Voice",
+          "definition": "competitor / (competitor + product mentions)",
+          "value": 0.29,
+          "confidence": 0.42,
+          "evidence_quotes": [
+            {
+              "quote": "Claude is steadier on long specs, but Gemini wins on multimodal for me",
+              "permalink": "https://www.reddit.com/r/OpenAI/comments/demo10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "competitor_name": "ChatGPT",
+      "positioning_summary": "insufficient_data",
+      "kpis": [
+        {
+          "kpi": "Share of Voice",
+          "definition": "competitor / (competitor + product mentions)",
+          "value": 0.31,
+          "confidence": 0.42,
+          "evidence_quotes": [
+            {
+              "quote": "Docs/Drive integration is the killer feature for me compared to ChatGPT",
+              "permalink": "https://www.reddit.com/r/google/comments/demo2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "retrieval": {
+    "top_k": 12,
+    "sources": [
+      {
+        "doc_id": "demo-1",
+        "chunk_id": "demo-1::chunk_0",
+        "permalink": "https://www.reddit.com/r/LocalLLaMA/comments/demo1",
+        "subreddit": "LocalLLaMA",
+        "created_at": "2026-01-20T10:30:00Z",
+        "snippet": "Gemini’s image+text understanding is the first one that actually helps my workflow"
+      }
+    ]
+  }
+}
